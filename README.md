@@ -6,6 +6,9 @@
   <a href="https://github.com/khoanguyen-sdet">
     <img src="https://img.shields.io/github/followers/khoanguyen-sdet?label=Followers&style=for-the-badge&logo=github&color=2196F3&logoColor=white" alt="GitHub Followers">
   </a>
+  <a href="https://khoanguyen-sdet.github.io">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Site-4CAF50?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio">
+  </a>
   <a href="https://www.linkedin.com/in/your-linkedin-profile">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
@@ -36,9 +39,13 @@
 Below are flagship quality engineering repositories and automation architectures designed for production-grade systems:
 
 * 🎭 [**Playwright Enterprise E2E Framework**](https://github.com/khoanguyen-sdet/playwright-enterprise-framework) – Scalable TypeScript framework with Page Object/Screenplay architecture, auth state reuse, sharding, and Allure reporting.
-* 🔌 [**API & Contract Testing Suite**](https://github.com/khoanguyen-sdet/api-contract-testing-suite) – Automated REST/GraphQL validation, OpenAPI schema verification, and Pact consumer-driven contract testing.
-* ⚡ [**k6 Performance & Load Platform**](https://github.com/khoanguyen-sdet/k6-performance-platform) – Distributed load, spike, and soak testing scripts with real-time Grafana + InfluxDB telemetry dashboards.
-* 📱 [**Mobile Cross-Platform Automation**](https://github.com/khoanguyen-sdet/mobile-appium-framework) – Unified iOS & Android test harness powered by Appium 2, WebdriverIO, and cloud device farm integration.
+* 🔌 [**API & Contract Testing Suite**](https://github.com/khoanguyen-sdet/api-contract-testing-suite) – Automated REST/GraphQL validation, OpenAPI schema verification, and Zod runtime contract testing.
+* ⚡ [**k6 Performance & Load Platform**](https://github.com/khoanguyen-sdet/k6-performance-platform) – Threshold-gated Smoke, Load, and Spike testing scripts enforcing p95/p99 SLOs in CI.
+* 📱 [**Mobile Cross-Platform Automation**](https://github.com/khoanguyen-sdet/mobile-appium-framework) – Unified iOS & Android test harness powered by Appium 2, WebdriverIO, and W3C Touch Actions.
+* 🧪 [**Python Pytest-BDD + Playwright**](https://github.com/khoanguyen-sdet/python-pytest-bdd-automation) – Behavior-Driven Development (Gherkin + `pytest-bdd`) with marker-driven CI and HTML reporting.
+* ☕ [**Selenium 4 + Java 21 + Docker Grid**](https://github.com/khoanguyen-sdet/selenium-java-grid-framework) – Thread-safe `ThreadLocal<WebDriver>` TestNG parallel suite with containerized Selenium Grid 4.
+* 🔐 [**Security & OWASP ZAP DAST Gate**](https://github.com/khoanguyen-sdet/security-dast-owasp-automation) – Automated OWASP ZAP baseline scanning and HTTP security header verification in CI/CD.
+* 🤖 [**AI, RAG & LLM Eval Automation**](https://github.com/khoanguyen-sdet/ai-rag-llm-eval-automation) – Golden-dataset faithfulness, hallucination detection, and prompt-injection guardrail testing.
 
 ---
 
